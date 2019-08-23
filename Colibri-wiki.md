@@ -14,11 +14,12 @@ so actually, colibri has a user table and a client table and maybe this bias is 
 
 **The satisfactions controller is basically a classic rails controller leading the user to classic rails views (erb.html)**
 
-Nevertheless, it has got 3 json API methods : run, index and json
+Nevertheless, it has got 4 json API methods : run, index, json, freelist
 
 - the run method is a complex filter on satisfactions records. It uses the private function prepare and some methods from the poll model : csv, count_sent_survets and stats
 - the index method renders a json output of all satisfactions feedbacks for all polls
 - the json method renders a json output of a single feedback given its id
+- the freelist method renders for the current user all feedbacks he has collected out of the files/folders system 
 
 the private function <u>prepare</u> creates the core of the SQL request. It validates the date/time range before constructing the request. It validates also the ncap parameter (to track feedbacks with dissatisfactions...) by converting it to an integer.
 It also permits to filter on groups or on the project manager email by giving a fragment or a full email to search
@@ -41,6 +42,13 @@ classic rails controller, mostly restricted to admin who manage the polls
 
 a getpolls method is open to all registered users, rendering a json output of all polls or a json list of poll ids for which the user has launched free surveys.
 
- 
+## surveys controller
 
+a classique json controller exploited by a single ajax view, only for team members
+
+a member of the team can : 
+- create new surveys (create method)
+- destroy the surveys he has created if still pending (destroy method)
+- list pending surveys for the whole team, for a specific group, with a filter on a specific date/time range, and list, poll by poll, his personal feedbacks or all feedbacks collected out of the files/folders system. For pending surveys, output is json only. For answers, output is csv (index method which uses the csv method of the poll model)
+- send mel associated to pending surveys for the whole team (show method whith an email params - email is not validated it should be event though a pre-validation is actually done in the ajax view)
 
