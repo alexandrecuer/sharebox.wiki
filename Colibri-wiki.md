@@ -16,7 +16,7 @@ so actually, colibri has a user table and a client table and maybe this bias is 
 
 Nevertheless, it has got 4 json API methods : run, index, json, freelist
 
-- the run method is a complex filter on satisfactions records. It uses the private function prepare and some methods from the poll model : csv, count_sent_survets and stats
+- the run method is a complex filter on satisfactions records. It uses the private function prepare and some methods from the poll model : csv, count_sent_surveys and stats
 - the index method renders a json output of all satisfactions feedbacks for all polls
 - the json method renders a json output of a single feedback given its id
 - the freelist method renders for the current user all feedbacks he has collected out of the files/folders system. This json request is used to generate the bottom of the free surveying dashboard, where a list of clickable project ids permits to open a modal window with a nice output for each feedback, using coloured stars
@@ -50,5 +50,5 @@ a member of the team can :
 - create new surveys (create method)
 - destroy the surveys he has created if still pending (destroy method)
 - list pending surveys for the whole team, for a specific group, with a filter on a specific date/time range, and list, poll by poll, his personal feedbacks or all feedbacks collected out of the files/folders system. For pending surveys, output is json only. For answers, output is csv (index method which uses the csv method of the poll model)
-- send mel associated to pending surveys for the whole team (show method whith an email params - email is not validated it should be event though a pre-validation is actually done in the ajax view)
+- send mel associated to pending surveys for the whole team (show method whith an email params - email is not validated it should be even though a pre-validation is actually done in the ajax view)
 
