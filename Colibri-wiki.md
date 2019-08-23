@@ -20,8 +20,8 @@ Nevertheless, it has got 3 json API methods : run, index and json
 - the index method renders a json output of all satisfactions feedbacks for all polls
 - the json method renders a json output of a single feedback given its id
 
-the private function <u>prepare</u> creates the core of the SQL request. It validates the data range before constructing the request. It validates also the ncap parameter (to track feedbacks with dissatisfactions...) by converting it to an integer.
-It also permits to filter on the project manager email by giving a fragment or a full email to search
+the private function <u>prepare</u> creates the core of the SQL request. It validates the date/time range before constructing the request. It validates also the ncap parameter (to track feedbacks with dissatisfactions...) by converting it to an integer.
+It also permits to filter on groups or on the project manager email by giving a fragment or a full email to search
 
 the private <u>arrange</u> function is responsible for producing outputs in a human readable json format. It is used by both run and index methods
 
