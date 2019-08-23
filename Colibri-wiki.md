@@ -38,7 +38,7 @@ Examples of API queryings whith the run method:
 
 ## polls controller
 
-classic rails controller, mostly restricted to admin who manage the polls
+classic rails controller, mostly restricted to admins for polls management
 
 a getpolls method is open to all registered users, rendering a json output of all polls or a json list of poll ids for which the user has launched free surveys.
 
