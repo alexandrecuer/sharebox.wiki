@@ -19,7 +19,7 @@ Nevertheless, it has got 4 json API methods : run, index, json, freelist
 - the run method is a complex filter on satisfactions records. It uses the private function prepare and some methods from the poll model : csv, count_sent_survets and stats
 - the index method renders a json output of all satisfactions feedbacks for all polls
 - the json method renders a json output of a single feedback given its id
-- the freelist method renders for the current user all feedbacks he has collected out of the files/folders system 
+- the freelist method renders for the current user all feedbacks he has collected out of the files/folders system, which is used in the free surveying dashboard
 
 the private function <u>prepare</u> creates the core of the SQL request. It validates the date/time range before constructing the request. It validates also the ncap parameter (to track feedbacks with dissatisfactions...) by converting it to an integer.
 It also permits to filter on groups or on the project manager email by giving a fragment or a full email to search
@@ -44,7 +44,7 @@ a getpolls method is open to all registered users, rendering a json output of al
 
 ## surveys controller
 
-a classique json controller exploited by a single ajax view, only for team members
+a classique json controller exploited by a single ajax view, only for team members : the free surveying dashboard
 
 a member of the team can : 
 - create new surveys (create method)
