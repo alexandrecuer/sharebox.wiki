@@ -2,7 +2,7 @@
 
 ## satisfactions controller
 
-The specificity of this controller is to permit to record satisfactions **in and out** of the files/folders system
+The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
 
 Out of the files/folder system means whitout connecting things to an online deliverable, hosted in a folder shared to registered customer ie a public user recorder in the User table
 
@@ -12,9 +12,9 @@ Once the email of a unregistered client has been validated  (after he has succes
 
 so actually, colibri has a user table and a client table and maybe this bias is too complicated......
 
-The satisfactions controller is basically a classic rails controller leading the user to classic rails views (erb.html)
+**The satisfactions controller is basically a classic rails controller leading the user to classic rails views (erb.html)**
 
-It has got 3 json API methods : run, index and json
+Nevertheless, it has got 3 json API methods : run, index and json
 
 - the run method is a complex filter on satisfactions records. It uses the private function prepare and some methods from the poll model : csv, count_sent_survets and stats
 - the index method renders a json output of all satisfactions feedbacks for all polls
