@@ -20,10 +20,13 @@ Nevertheless, it has got 3 json API methods : run, index and json
 - the index method renders a json output of all satisfactions feedbacks for all polls
 - the json method renders a json output of a single feedback given its id
 
-the private function prepare creates the core of the SQL request. It validates the data range before constructing the request. It validates also the ncap parameter (to track feedbacks with dissatisfactions...) by converting it to an integer.
+the private function <u>prepare</u> creates the core of the SQL request. It validates the data range before constructing the request. It validates also the ncap parameter (to track feedbacks with dissatisfactions...) by converting it to an integer.
 It also permits to filter on the project manager email by giving a fragment or a full email to search
 
-the private arrange function is responsible for producing outputs in a human readable json format. It is used by both run and index methods
+the private <u>arrange</u> function is responsible for producing outputs in a human readable json format. It is used by both run and index methods
+
+The private <u>gentitle</u> function is used only once in the create method when dealing with a free survey. It generates the so-called meta case_number from the survey parameters (description, client_mel, by). It is a very basic function....
+When dealing with a survey in the files/folders system, we use the calc_meta method of the satisfaction model, which is responsible for producing the case_number meta in the classic situation, requesting necessary datas in the folders and users records. calc_meta called without any arguments burns three SQL requests. Sometimes and to go faster, calc_meta is called with 2 arguments : the folder record and the client/user record. In that case, it burns only one SQL record (to find the folder owner email) and is very similar to gentitle  
 
  
 
