@@ -4,7 +4,7 @@
 
 The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
 
-Out of the files/folder system means whitout connecting things to an online deliverable, hosted in a folder shared to registered customer ie a public user recorder in the User table
+Out of the files/folder system means whitout connecting things to an online deliverable, hosted in a folder shared to registered customer ie a public user recorded in the User table
 
 We call this "free surveying of unregistered clients". It means we can survey client emails that are not recorded in the user table.
 
@@ -26,7 +26,20 @@ It also permits to filter on groups or on the project manager email by giving a 
 the private <u>arrange</u> function is responsible for producing outputs in a human readable json format. It is used by both run and index methods
 
 The private <u>gentitle</u> function is used only once in the create method when dealing with a free survey. It generates the so-called meta case_number from the survey parameters (description, client_mel, by). It is a very basic function....
-When dealing with a survey in the files/folders system, we use the calc_meta method of the satisfaction model, which is responsible for producing the case_number meta in the classic situation, requesting necessary datas in the folders and users records. calc_meta called without any arguments burns three SQL requests. Sometimes and to go faster, calc_meta is called with 2 arguments : the folder record and the client/user record. In that case, it burns only one SQL record (to find the folder owner email) and is very similar to gentitle  
+When dealing with a survey in the files/folders system, we use the calc_meta method of the satisfaction model, which is responsible for producing the case_number meta in the classic situation, requesting necessary datas in the folders and users records. calc_meta called without any arguments burns three SQL requests. Sometimes and to go faster, calc_meta is called with 2 arguments : the folder record and the client/user record. In that case, it burns only one SQL record (to find the folder owner email) and is very similar to gentitle
+
+Examples of API queryings whith the run method:
+> /satisfactions/run/2?groups=DirCE/DLCF&start=2019-02-23&end=2019-08-24&csv=1
+
+> /satisfactions/run/2?start=2019-02-23&end=2019-08-24&email=florence
+
+> /satisfactions/run/2?ncap=2
+
+## polls controller
+
+classic rails controller, mostly restricted to admin who manage the polls
+
+a getpolls method is open to all registered users, rendering a json output of all polls or a json list of poll ids for which the user has launched free surveys.
 
  
 
