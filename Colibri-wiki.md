@@ -1,5 +1,11 @@
 # colibri architecture overview
 
+## folders controller
+
+The list json method is intended to assure à fluid navigation experience to the user whithin the files/folders system
+
+
+
 ## satisfactions controller
 
 The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
