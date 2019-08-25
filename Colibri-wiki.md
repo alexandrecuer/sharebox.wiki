@@ -2,8 +2,8 @@
 
 ## folders controller
 
-The list json method is intended to assure à fluid navigation experience to the user whithin the files/folders system
-
+The list json method is intended to assure a fluid navigation experience to the user whithin the files/folders system
+This method is low cost, using the folders metadatas (stored in field lists) and once the has_shared_access? method of the user model
 
 
 ## satisfactions controller
