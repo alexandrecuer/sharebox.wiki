@@ -6,6 +6,7 @@ The list json method is intended to assure a fluid navigation experience to the 
 
 This method is low cost, using the folders metadatas (stored in field lists) and once the has_shared_access? method of the user model
 
+The browse method is half a json API method, used on the fly to regenerate a folder fragment 
 
 ## satisfactions controller
 
