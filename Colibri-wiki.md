@@ -35,7 +35,7 @@ the calc_meta method from the satisfaction method...it checks if folder case num
 
 ## ajax browsing system 
 
-The navigation in the files/folders system uses initially the list and getpolls methods, but others methods are called while the user deeply explore the tree :
+The navigation in the files/folders system uses initially the list and getpolls methods to feed the root tree view and the polls javascript list, but others json methods are called while the user deeply explore the tree :
 - browse?id=folder_id to regenerate fragments
 - getshares/folder_id, when a new share is created, to update the shares'list
 - users?melfrag=sometext to achieve autocompletion on users emails
@@ -45,6 +45,7 @@ The navigation in the files/folders system uses initially the list and getpolls 
 - create_folder
 - delete_folder/folder_id
 - upload_asset
+- delete_asset/id
 
 ## satisfactions controller
 
