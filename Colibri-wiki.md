@@ -22,6 +22,10 @@ This is the "classic browsing system" for public users.
 
 Please note there is no new satisfaction form integrated to the ajax browsing system. At this stage, the ajax browsing system is intended to private users.
 
+For folder creation, the controller has implemented :
+- the classic rails create method
+- the json method create_folder
+
 ## satisfactions controller
 
 The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
