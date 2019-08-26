@@ -7,8 +7,8 @@ The list json method is intended to assure a fluid navigation experience to the 
 This method is low cost, using the folders metadatas (stored in field lists) and once the has_shared_access? method of the user model
 
 The browse method is : 
-- half a json API method, used on the fly to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after the user has added or deleted shares
-- half a classic rails method, leading to the new ajax browsing system, via the browse.html.erb of views/folders, or to the old browsing style navigation (browse?oldstyle=1) through the folders controller show method
+- half a json API method, used on the fly to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after a user has added or deleted shares
+- half a classic rails method, leading to the new ajax browsing system, via the browse.html.erb of views/folders, or to the old browsing style navigation (browse?oldstyle=1) through the show.html.erb
 
 ## satisfactions controller
 
