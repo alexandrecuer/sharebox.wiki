@@ -14,6 +14,14 @@ The browse method is :
 - half a json API method, used on the fly to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after a user has added or deleted shares....this status verification burns a single SQL request and can be easily achieved with folders metadatas (stored in field lists)
 - half a classic rails method, leading to the new ajax browsing system, via the browse.html.erb of views/folders, or to the old browsing style navigation (browse?oldstyle=1) through the show.html.erb
 
+The classic navigation method relies on the show method, which output the current_folder record to show.html.erb
+- If the current_user has already expressed a feedback, the show method redirect to the satisfaction_path.
+- If the folder is polled, shared to the current_user who has not recorded a feedback, the show method render the new satisfaction form
+
+This is the classic browsing system for public user.
+
+Please note there is no new satisfaction form integrated to the new ajax browsing system. At this stage, the new ajax browsing system is intended to private users.
+
 ## satisfactions controller
 
 The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
