@@ -2,7 +2,7 @@
 
 ## folders controller
 
-The list json method is intended to assure a fluid navigation experience to the user within the files/folders system. This experience is what we call the new ajax browsing system
+The list json method is intended to assure a fluid navigation experience to the user within the files/folders system. This experience is what we call the "new ajax browsing system"
 
 The list method renders the folder datas and all datas describing related objects connected to the folder  : subfolders, assets, shares, feedbacks
 
@@ -20,7 +20,7 @@ The classic navigation method relies on the show method, which outputs the curre
 
 This is the classic browsing system for public user.
 
-Please note there is no new satisfaction form integrated to the new ajax browsing system. At this stage, the new ajax browsing system is intended to private users.
+Please note there is no new satisfaction form integrated to the "new ajax browsing system". At this stage, the "new ajax browsing system" is intended to private users.
 
 ## satisfactions controller
 
