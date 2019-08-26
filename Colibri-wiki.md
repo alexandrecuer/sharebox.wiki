@@ -18,7 +18,7 @@ The old navigation system uses breadcrumbs and relies on the show method, which 
 - If the current_user already expressed a feedback, the show method redirects to the corresponding satisfaction_path.
 - If the folder is polled, shared to the current_user who has not recorded a feedback, the show method renders the new satisfaction form
 
-This is the "classic browsing system" for public user.
+This is the "classic browsing system" for public users.
 
 Please note there is no new satisfaction form integrated to the ajax browsing system. At this stage, the ajax browsing system is intended to private users.
 
