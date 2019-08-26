@@ -12,7 +12,7 @@ This method is low cost, using a few join requests and once the has_shared_acces
 
 The browse method is : 
 - half a json API method, used on the fly by the ajax browsing system to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after a user has added or deleted shares....this status verification burns a single SQL request and can be easily achieved with folders metadatas (stored in field lists)
-- half a classic rails method, leading to the new ajax browsing system, via the browse.html.erb of views/folders, or to the old browsing style navigation (browse?oldstyle=1) through the show.html.erb
+- half a classic rails method, leading to the ajax browsing system, via the browse.html.erb of views/folders, or to the old browsing style navigation (browse?oldstyle=1) through the show.html.erb
 
 The classic navigation method relies on the show method, which outputs the current_folder record to show.html.erb
 - If the current_user already expressed a feedback, the show method redirects to the corresponding satisfaction_path.
