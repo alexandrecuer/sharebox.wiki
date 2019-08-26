@@ -31,7 +31,7 @@ They both create a new folder record and use the initialize_meta method of the f
 Things are similar as far as folder update is concerned :
 - the update_folder method is used in ajax views. It uses the calc_meta method from the satisfaction method to update meta field of all related feedbacks...it does not modify the folder metadatas....
 - the update method is a classic rails method...it should also use 
-the calc_meta method from the satisfaction method...it checks if folder case number has already bien used for another folder (no real interest ?)
+the calc_meta method from the satisfaction method...it checks if folder case number has already been used for another folder (no real interest ?)
 
 ## satisfactions controller
 
