@@ -25,6 +25,7 @@ Please note there is no new satisfaction form integrated to the ajax browsing sy
 For folder creation, the controller offers 2 options :
 - the classic rails create method
 - the json method create_folder
+
 Both create a new folder record and use the initialize_meta method of the folder model to initialize the list field
 
 ## satisfactions controller
