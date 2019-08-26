@@ -8,7 +8,7 @@ The list method renders the folder datas and all datas describing related object
 
 When given no id, the list method also renders the folders shared to the current user by others
 
-This method is low cost, using a few join requests and once the has_shared_access? method of the user model.
+This method is low cost, using a few join requests and once the has_shared_access? method of the user model (which is indeed costly)
 
 The browse method is : 
 - half a json API method, used on the fly to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after a user has added or deleted shares....this status verification burns a single SQL request and can be easily achieved with folders metadatas (stored in field lists)
