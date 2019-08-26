@@ -33,6 +33,19 @@ Things are similar as far as folder update is concerned :
 - the update method is a classic rails method...it should also use 
 the calc_meta method from the satisfaction method...it checks if folder case number has already been used for another folder (no real interest ?)
 
+## ajax browsing system 
+
+The navigation in the files/folders system uses initially the list and getpolls methods, but others methods are called while the user deeply explore the tree :
+- browse?id=folder_id to regenerate fragments
+- getshares/folder_id, when a new share is created, to update the shares'list
+- users?melfrag=sometext to achieve autocompletion on users emails
+- update_folder
+- share
+- delete_share/folder_id/share_id
+- create_folder
+- delete_folder/folder_id
+- upload_asset
+
 ## satisfactions controller
 
 The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
