@@ -4,6 +4,10 @@
 
 The list json method is intended to assure a fluid navigation experience to the user within the files/folders system
 
+It renders the folder datas and all datas describing related objects connected to the folder  : subfolders, assets, shares, feedbacks
+
+When given no id, the list method also renders the folders shared to the current user by others
+
 This method is low cost, using the folders metadatas (stored in field lists) and once the has_shared_access? method of the user model
 
 The browse method is : 
