@@ -8,10 +8,10 @@ It renders the folder datas and all datas describing related objects connected t
 
 When given no id, the list method also renders the folders shared to the current user by others
 
-This method is low cost, using the folders metadatas (stored in field lists) and once the has_shared_access? method of the user model
+This method is low cost, using a few join requests and once the has_shared_access? method of the user model
 
 The browse method is : 
-- half a json API method, used on the fly to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after a user has added or deleted shares
+- half a json API method, used on the fly to regenerate a folder fragment in order to correctly indicate its status (shared or not)...Indeed, a status modification may occur after a user has added or deleted shares....this status verification burns a single SQL request and can be easily achieved with folders metadatas (stored in field lists)
 - half a classic rails method, leading to the new ajax browsing system, via the browse.html.erb of views/folders, or to the old browsing style navigation (browse?oldstyle=1) through the show.html.erb
 
 ## satisfactions controller
