@@ -43,6 +43,8 @@ This model contains 4 methods to deal with folders metadatas :
 
 examples of folder metadatas:
 - {"shares":[87,89,86,88,92,93],"satis":[]}
+- {"shares":[76,74,75,77],"satis":[],"swarmed_to":31}
+- ggg
 
 
 ## ajax browsing system 
