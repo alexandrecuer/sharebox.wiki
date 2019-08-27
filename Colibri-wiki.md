@@ -40,8 +40,7 @@ This model contains 3 methods to deal with folders metadatas :
 - calc_meta
 - get_meta
 
-Examples of folder metadatas:
-- 
+examples of folder metadatas:
 {"shares":[87,89,86,88,92,93],"satis":[]}
 
 
