@@ -35,7 +35,7 @@ the calc_meta method from the satisfaction method...it checks if folder case num
 
 ## folder model
 
-This model contains 3 methods to deal with folders metadatas :
+This model contains 4 methods to deal with folders metadatas :
 - initialize_meta
 - calc_meta
 - get_meta
