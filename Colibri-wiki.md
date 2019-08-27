@@ -33,6 +33,13 @@ Things are similar as far as folder update is concerned :
 - the update method is a classic rails method...it should also use 
 the calc_meta method from the satisfaction method...it checks if folder case number has already been used for another folder (no real interest ?)
 
+## folder model
+
+This model contains 3 methods to deal with folders metadatas :
+- initialize_meta
+- calc_meta
+- get_meta
+
 ## ajax browsing system 
 
 The navigation in the files/folders system uses initially the list and getpolls methods to feed the root tree view and the polls javascript list, but others json methods are called while the user deeply explore the tree :
