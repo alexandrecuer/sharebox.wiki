@@ -44,7 +44,9 @@ This model contains 4 methods to deal with folders metadatas :
 examples of folder metadatas:
 - {"shares":[87,89,86,88,92,93],"satis":[]}
 - {"shares":[76,74,75,77],"satis":[],"swarmed_to":31}
-- ggg
+- {"shares":[63],"satis":[21]}
+
+The json method process_share_emails of the folder model checks if folder belongs to current_user, then downcases all the given emails. It searchs in the shared_folders table if the folder already owns shares for the downcased emails....if not, the method creates the new shares and update the folder metas via the calc_meta method of the folder model
 
 
 ## ajax browsing system 
