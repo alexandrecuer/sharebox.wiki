@@ -39,9 +39,10 @@ This model contains 3 methods to deal with folders metadatas :
 - initialize_meta
 - calc_meta
 - get_meta
+- legacy which returns the id of the user being granted the folder as swarmed (when a private user usr2 creates a subfolder B in a folder A for which he was granted a share by a user usr1, we consider B as a folder swarmed to usr1 : usr1 has a superuser access to folder B)
 
 examples of folder metadatas:
-{"shares":[87,89,86,88,92,93],"satis":[]}
+- {"shares":[87,89,86,88,92,93],"satis":[]}
 
 
 ## ajax browsing system 
