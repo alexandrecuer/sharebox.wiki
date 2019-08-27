@@ -67,11 +67,13 @@ The navigation in the files/folders system uses initially the list and getpolls 
 
 ## shared_folders controller
 
-Dedicated to share management, this controller contains 4 json API methods : 
-- contact_customer, which begins by checking if the current_user is the folder owner. If yes, it Scrolls through the shared_folders table in search of a share corresponding to the directory number and the downcased email given in params. Uses the email_customer 
+Dedicated to share management and accessible only to registered users, this controller contains 4 json API methods : 
+- contact_customer, which begins by checking if the current_user is the folder owner. If yes, it scrolls through the shared_folders table in search of a share corresponding to the directory number and the downcased email given in params. If all tests are passed successfully, it uses the email_customer method from the folder model to send the email
 - getshares, which renders a json list of shares for a given folder
 - share, which relies on the process_share_emails method of the folder model
 - delete_share, which calls the calc_meta method of the folder model after a share has been successfully destroyed
+
+The index method is a "reach new version" method....it launch the folders metadatas updates (stored in field list)
 
 ## satisfactions controller
 
