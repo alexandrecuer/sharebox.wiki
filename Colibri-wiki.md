@@ -49,7 +49,7 @@ The navigation in the files/folders system uses initially the list and getpolls 
 
 ## satisfactions controller
 
-The specificity of this controller is to permit to record satisfactions **IN and OUT** of the files/folders system
+The specificity of this controller is to permit, via its create method, to record satisfactions **IN and OUT** of the files/folders system
 
 Out of the files/folder system means whitout connecting things to an online deliverable, hosted in a folder shared to registered customer ie a public user recorded in the User table
 
@@ -58,6 +58,8 @@ We call this "free surveying of unregistered clients". It means we can survey cl
 Once the email of a unregistered client has been validated  (after he has successfully answered to a free survey) he is recorded in the client table which is used for autocompletion tasks in the free surveying dashboard
 
 so actually, colibri has a user table and a client table and maybe this bias is too complicated......
+
+On the other hand, when recording a feedback related to folder, the create method uses the calc_meta method of the folder model in order to store the new feedback number in the folder metadatas json field...
 
 **The satisfactions controller is basically a classic rails controller leading the user to classic rails views (erb.html)**
 
