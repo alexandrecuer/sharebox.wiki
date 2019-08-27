@@ -40,6 +40,11 @@ This model contains 3 methods to deal with folders metadatas :
 - calc_meta
 - get_meta
 
+Examples of folder metadatas:
+- 
+{"shares":[87,89,86,88,92,93],"satis":[]}
+
+
 ## ajax browsing system 
 
 The navigation in the files/folders system uses initially the list and getpolls methods to feed the root tree view and the polls javascript list, but others json methods are called while the user deeply explore the tree :
