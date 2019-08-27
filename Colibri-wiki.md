@@ -65,6 +65,14 @@ The navigation in the files/folders system uses initially the list and getpolls 
 - upload_asset
 - delete_asset/id
 
+## shared_folders controller
+
+Dedicated to share management, this controller contains 4 json API methods : 
+- contact_customer, which begins by checking if the current_user is the folder owner. If yes, downcases the email given in params. It 
+- getshares, which renders a json list of shares for a given folder
+- share, which relies on the process_share_emails method of the folder model
+- delete_share, which calls the calc_meta method of the folder model after a share has been successfully destroyed
+
 ## satisfactions controller
 
 The specificity of this controller is to permit, via its create method, to record satisfactions **IN and OUT** of the files/folders system
