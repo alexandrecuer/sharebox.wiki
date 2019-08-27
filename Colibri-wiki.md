@@ -46,7 +46,9 @@ examples of folder metadatas:
 - {"shares":[76,74,75,77],"satis":[],"swarmed_to":31}
 - {"shares":[63],"satis":[21]}
 
-The json method process_share_emails of the folder model checks if folder belongs to current_user, then downcases all the emails given in params. It searchs in the shared_folders table if the folder already owns shares for the downcased emails....if not, the method creates the new shares and updates the folder metas via the calc_meta method of the folder model
+The method process_share_emails of the folder model checks if folder belongs to current_user, then downcases all the emails given in params. It searchs in the shared_folders table if the folder already owns shares for the downcased emails....if not, the method creates the new shares and updates the folder metas via the calc_meta method of the folder model
+
+The folder model also includes a move method which is intended to be the core method for moving/drag'n'drops operations in the future....2 API json methods are implemented in the admin controller using this move method....work in progress
 
 
 ## ajax browsing system 
