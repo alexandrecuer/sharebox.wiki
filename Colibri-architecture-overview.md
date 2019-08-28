@@ -67,7 +67,7 @@ The navigation in the files/folders system uses initially the list and getpolls 
 
 ## shared_folders controller
 
-Dedicated to share management and accessible only to registered users, this controller contains 4 json API methods : 
+Dedicated to share management and accessible only to registered users, this controller contains 4 json API methods, used by the ajax browsing system : 
 - contact_customer, which begins by checking if the current_user is the folder owner. If yes, it scrolls through the shared_folders table in search of a share corresponding to the directory number and the downcased email given in params. If all tests are passed successfully, it uses the email_customer method from the folder model to send the email
 - getshares, which renders a json list of shares for a given folder
 - share, which relies on the process_share_emails method of the folder model
