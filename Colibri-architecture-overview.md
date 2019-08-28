@@ -73,7 +73,7 @@ Dedicated to share management and accessible only to registered users, this cont
 - share, which relies on the process_share_emails method of the folder model
 - delete_share, which calls the calc_meta method of the folder model after a share has been successfully destroyed
 
-The index method is a "reach new version" method....it launch manually the folders metadatas updates (stored in field list)
+The index method is a "reach new version" method....it launches manually the folders metadatas updates (stored in field list)
 
 All others methods are classic REST methods, deprecated but still usable via classic rails routes (browse?oldstyle=1)
 
