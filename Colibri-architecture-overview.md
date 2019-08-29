@@ -46,7 +46,21 @@ examples of folder metadatas:
 - {"shares":[76,74,75,77],"satis":[],"swarmed_to":31}
 - {"shares":[63],"satis":[21]}
 
-The method process_share_emails of the folder model checks if folder belongs to current_user, then downcases all the emails given in params. It searchs in the shared_folders table if the folder already owns share(s) for the downcased email(s)....if not, the method creates the new share(s) and updates the folder metas via the calc_meta method of the folder model
+The method process_share_emails of the folder model checks if folder belongs to current_user, then downcases all the emails given in params. It searchs in the shared_folders table if the folder already owns share(s) for the downcased email(s)....
+
+Such a request can be achieved with the following piece of code : 
+
+`
+current_user.shared_folders.where("LOWER(share_email) = ? and folder_id = ?", email_to_search, self.id)
+`
+
+which produces the following SQL sentence : 
+
+`
+SELECT "shared_folders".* FROM "shared_folders" WHERE "shared_folders"."user_id" = $1 AND (LOWER(share_email) = 'alexandre.cuer@wanadoo.fr' and folder_id = 45)  [["user_id", 4]]
+`
+
+If no share is returned, the method creates the new share and updates the folder metas via the calc_meta method of the folder model
 
 The folder model also includes a move method which is intended to be the core method for folder moves/drag'n'drops operations in the future....2 API json methods are implemented in the admin controller using this move method....work in progress
 
