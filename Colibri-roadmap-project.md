@@ -1,1 +1,15 @@
 Work in progress
+
+Evolution of customer satisfaction over the years....
+
+Give the ability to public users to define their own Amazon S3 containers
+
+Drag n drop folders
+
+Assets versionning
+
+Project management facilities
+
+Markdown document creator with summary and updates history
+
+Assets metadatas for knowledge management
