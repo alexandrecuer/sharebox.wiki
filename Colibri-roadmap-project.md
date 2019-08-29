@@ -1,15 +1,17 @@
 Work in progress
 
-Evolution of customer satisfaction over the years....
+Some ideas with no hierarchy : 
 
-Give the ability to public users to define their own Amazon S3 containers
+- Evolution of customer satisfaction over the years....
 
-Drag n drop folders
+- Give the ability to public users to define their own Amazon S3 containers
 
-Assets versionning
+- Drag n drop folders
 
-Project management facilities
+- Assets versionning
 
-Markdown document creator with summary and updates history
+- Project management facilities
 
-Assets metadatas for knowledge management
+- Markdown document creator with summary and updates history
+
+- Assets metadatas for knowledge management
