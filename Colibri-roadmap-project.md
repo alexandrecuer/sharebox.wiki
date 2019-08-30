@@ -2,6 +2,8 @@ Work in progress
 
 Some ideas with no hierarchy : 
 
+- add to the statistics dashboard the ability to filter on project managers emails
+
 - Evolution of customer satisfaction over the years....
 
 - Give the ability to public users to define their own Amazon S3 containers
