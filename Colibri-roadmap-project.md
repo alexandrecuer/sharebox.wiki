@@ -2,7 +2,7 @@ Work in progress
 
 Some ideas with no hierarchy : 
 
-- add to the statistics dashboard the ability to filter on project managers emails (easy - the rune method is already with the email param)
+- add to the statistics dashboard the ability to filter on project managers emails (easy - the run json method is already with the email param)
 
 - Evolution of customer satisfaction over the years....
 
