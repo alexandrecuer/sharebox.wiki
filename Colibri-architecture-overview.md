@@ -54,13 +54,24 @@ Such a request can be achieved with the following piece of code :
 current_user.shared_folders.where("LOWER(share_email) = ? and folder_id = ?", email_to_search, self.id)
 `
 
-which produces the following SQL sentence : 
+which produces a SQL sentence of this type : 
 
 `
 SELECT "shared_folders".* FROM "shared_folders" WHERE "shared_folders"."user_id" = $1 AND (LOWER(share_email) = 'alexandre.cuer@wanadoo.fr' and folder_id = 45)  [["user_id", 4]]
 `
 
-If no share is returned, the method creates the new share and updates the folder metas via the calc_meta method of the folder model
+Actually, the complete piece of code is : 
+
+```
+if Rails.configuration.sharebox["downcase_email_search_autocomplete"]
+    email_to_search=email_to_search.downcase
+    share=current_user.shared_folders.where("LOWER(share_email) = ? and folder_id = ?", email_to_search, self.id)[0]
+else
+    share=current_user.shared_folders.find_by_share_email_and_folder_id(email_to_search,self.id)
+end
+```
+
+If `share` is `nill`, the method creates the new share and updates the folder metas via the calc_meta method of the folder model
 
 The folder model also includes a move method which is intended to be the core method for folder moves/drag'n'drops operations in the future....2 API json methods are implemented in the admin controller using this move method....work in progress
 
