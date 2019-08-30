@@ -2,7 +2,9 @@ Work in progress
 
 Some ideas with no hierarchy : 
 
-- add to the statistics dashboard the ability to filter on project managers emails (easy - the run json method is already with the email param)
+- add to the statistics dashboard the ability to filter on project managers emails (easy - the run json method is ready with the email param)
+
+- start and stop polls (like in limesurvey)
 
 - Evolution of customer satisfaction over the years....
 
