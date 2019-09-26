@@ -8,7 +8,7 @@ Work in progress
 # priority 4 gray
 ```
 
-Some ideas with no hierarchy : 
+Some ideas with hierarchy : 
 
 ```diff 
 + add to the statistics dashboard the ability to filter on project managers emails 
