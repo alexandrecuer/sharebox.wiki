@@ -20,11 +20,11 @@ Some ideas with hierarchy :
 ```
 
 ```diff 
-- Evolution of customer satisfaction over the years....
++ Evolution of customer satisfaction over the years....
 ```
 
 ```diff 
-+ Give the ability to public users to define their own Amazon S3 containers
+- Give the ability to public users to define their own Amazon S3 containers
 ```
 
 ```diff 
@@ -40,7 +40,7 @@ Some ideas with hierarchy :
 ```
 
 ```diff 
-- Markdown document creator with summary (and updates history)
++ Markdown document creator with summary (and updates history)
 ```
 
 ```diff 
