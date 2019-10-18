@@ -1,6 +1,6 @@
 Work in progress
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `if we keep only one, the priority task would be :  Markdown document creator with a document saved in a text field`
+TODO ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Give the ability to public users to define their own Amazon S3 containers`
 ```diff
 - priority 1 red
 + priority 2 green
